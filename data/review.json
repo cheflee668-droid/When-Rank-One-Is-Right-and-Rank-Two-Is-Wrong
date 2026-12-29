@@ -1,0 +1,33 @@
+{
+  "source": "Corrected author summary. Uncertainty counts reader-by-pair reviews. Referral and retention count unique photo pairs. Full counts use the original score matrices.",
+  "review": {
+    "pairs": 481,
+    "double_rated": 481,
+    "referred": 28,
+    "retained": 453,
+    "excluded": 28,
+    "reported_uncertainty_pct": 0.4,
+    "reported_agreement_pct": 99.8,
+    "reported_kappa": 0.996,
+    "reader_pair_reviews": 962,
+    "uncertain_reviews": 4
+  },
+  "models": {
+    "q": {
+      "retained_separate": 153,
+      "retained_joint": 105
+    },
+    "c": {
+      "retained_separate": 47,
+      "retained_joint": 29
+    },
+    "google": {
+      "retained_separate": 96,
+      "retained_joint": 64
+    },
+    "timm": {
+      "retained_separate": 130,
+      "retained_joint": 101
+    }
+  }
+}
